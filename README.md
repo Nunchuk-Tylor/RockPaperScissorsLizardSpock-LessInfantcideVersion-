@@ -1,6 +1,6 @@
 # Rock–Paper–Scissors–Lizard–Spock
 
-## 📖 Description
+## Description
 This is a Rock/Paper/Scissors style game where you have five options to choose from built in Java code.
 
 ## How to Run
